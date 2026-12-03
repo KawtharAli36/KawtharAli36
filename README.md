@@ -81,4 +81,3 @@ I'm open to internships, collaborations, and conversations about networking and 
 
 - LinkedIn: [linkedin.com/in/kawtharali36](https://www.linkedin.com/in/kawtharali36/)
 - Credly: [credly.com/users/kawtharali36](https://www.credly.com/users/kawtharali36)
-- Email: kawthar.ali.jobs@gmail.com
