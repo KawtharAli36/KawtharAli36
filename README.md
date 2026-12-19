@@ -10,7 +10,7 @@
 📍 Manama, Bahrain
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-kawtharali36-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kawtharali36/)
-[![Credly](https://img.shields.io/badge/Credly-Certifications-FF6B00?style=for-the-badge&logo=credly&logoColor=white)](https://www.credly.com/users/kawtharali36)
+[![Credly](https://img.shields.io/badge/Credly-Certifications-FF6B00?style=for-the-badge&logo=credly&logoColor=white)](https://www.credly.com/users/kawthar-ali36)
 [![GitHub](https://img.shields.io/badge/GitHub-kawtharali36-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kawtharali36)
 
 Senior Communications and Networks Engineering student at Bahrain Polytechnic with a strong foundation in telecommunications systems, digital electronics, machine learning in MATLAB, and enterprise network design. My work spans from physical-layer RF/PCB hardware and DSP up to end-to-end routing topologies and simulation.
