@@ -4,11 +4,6 @@
 </picture>
 <sub>Every fish is one of my repositories; the big ones have the most stars.</sub>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="art/header-dark.svg" />
-  <img src="art/header-light.svg" width="100%" alt="Kawthar Ali" />
-</picture>
-
 # Hi, I'm Kawthar Ali 👋
 
 **Communications & Networks Engineering Student** · **IEEE & ComSoc Student Member**  
