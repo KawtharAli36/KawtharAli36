@@ -102,5 +102,4 @@ Senior Communications and Networks Engineering student at Bahrain Polytechnic wi
 
 ### 🤝 Connect
 
-Feel free to reach out on [LinkedIn](https://www.linkedin.com/in/kawtharali36/) or check my badges on [Credly](https://www.credly.com/users/kawtharali36).  
-<sub>Aquarium · fish are repos, seaweed is contributions · made with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub>
+Feel free to reach out on [LinkedIn](https://www.linkedin.com/in/kawtharali36/) or check my badges on [Credly](https://www.credly.com/users/kawthar-ali36).  
