@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="art/header-dark.svg">
+  <img alt="Kawthar Ali" src="art/header-light.svg">
+</picture>
+
 # Hi, I'm Kawthar Ali 👋
 
 **Communications & Networks Engineering student** | IEEE & ComSoc Student Member
